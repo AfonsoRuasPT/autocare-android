@@ -1,0 +1,9 @@
+# Copiar para `local.properties` (NÃO versionado) e preencher.
+sdk.dir=/caminho/para/Android/sdk
+
+# Google AI Studio (Gemini)
+GEMINI_API_KEY=put_your_key_here
+# Google Maps SDK for Android
+MAPS_API_KEY=put_your_key_here
+
+# Firebase: colocar o google-services.json em app/ (também não versionado)

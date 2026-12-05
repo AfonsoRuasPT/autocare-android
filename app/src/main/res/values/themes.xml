@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Base application theme -->
+    <style name="Base.Theme.AutoCare" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/accent</item>
+        <item name="colorPrimaryDark">@color/primary_dark</item>
+        <item name="colorPrimaryContainer">@color/accent_container</item>
+        <item name="colorSecondary">@color/accent</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">true</item>
+        <item name="materialCardViewStyle">@style/Widget.AutoCare.CardView</item>
+        <item name="switchStyle">@style/Widget.AutoCare.Switch</item>
+        <item name="textInputStyle">@style/Widget.AutoCare.TextInputLayout</item>
+    </style>
+
+    <style name="Theme.AutoCare" parent="Base.Theme.AutoCare" />
+
+    <!-- Card -->
+    <style name="Widget.AutoCare.CardView" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">3dp</item>
+        <item name="strokeWidth">0dp</item>
+        <item name="cardBackgroundColor">@color/card_bg</item>
+    </style>
+
+    <!-- Switch -->
+    <style name="Widget.AutoCare.Switch" parent="Widget.Material3.CompoundButton.Switch">
+        <item name="thumbTint">@color/white</item>
+    </style>
+
+    <!-- TextInputLayout -->
+    <style name="Widget.AutoCare.TextInputLayout" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">@color/accent</item>
+        <item name="hintTextColor">@color/text_secondary</item>
+        <item name="boxCornerRadiusTopStart">12dp</item>
+        <item name="boxCornerRadiusTopEnd">12dp</item>
+        <item name="boxCornerRadiusBottomStart">12dp</item>
+        <item name="boxCornerRadiusBottomEnd">12dp</item>
+    </style>
+
+    <!-- TextAppearance -->
+    <style name="TextAppearance.AutoCare.FieldLabel" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+
+    <!-- ShapeAppearance overlays -->
+    <style name="ShapeAppearanceOverlay.App.CornerSize50Percent" parent="">
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <style name="ShapeAppearance.Car.RoundedCorner" parent="">
+        <item name="cornerSize">14dp</item>
+    </style>
+
+    <style name="RoundedCorner12" parent="">
+        <item name="cornerSize">12dp</item>
+    </style>
+
+    <style name="CircleShape" parent="">
+        <item name="cornerSize">50%</item>
+    </style>
+
+</resources>

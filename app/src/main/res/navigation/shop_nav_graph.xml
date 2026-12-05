@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/shop_nav_graph"
+    app:startDestination="@id/shopDashboardFragment">
+
+    <fragment
+        android:id="@+id/shopDashboardFragment"
+        android:name="com.autocare.ui.shop.ShopDashboardFragment"
+        android:label="Shop Dashboard"
+        tools:layout="@layout/fragment_shop_dashboard">
+        <action
+            android:id="@+id/action_shopDashboardFragment_to_shopRepairUpdaterFragment"
+            app:destination="@id/shopRepairUpdaterFragment" />
+        <action
+            android:id="@+id/action_shopDashboardFragment_to_shopChatFragment"
+            app:destination="@id/shopChatFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/shopFinancialsFragment"
+        android:name="com.autocare.ui.shop.ShopFinancialsFragment"
+        android:label="Financials"
+        tools:layout="@layout/fragment_shop_financials">
+        <action
+            android:id="@+id/action_shopFinancialsFragment_to_repairFinancialsFragment"
+            app:destination="@id/repairFinancialsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/repairFinancialsFragment"
+        android:name="com.autocare.ui.shop.RepairFinancialsFragment"
+        android:label="Repair Financials"
+        tools:layout="@layout/fragment_repair_financials">
+        <argument
+            android:name="repairId"
+            app:argType="string" />
+        <argument
+            android:name="clientName"
+            app:argType="string" />
+        <argument
+            android:name="carModel"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/shopProfileFragment"
+        android:name="com.autocare.ui.shop.ShopProfileFragment"
+        android:label="Shop Profile"
+        tools:layout="@layout/fragment_shop_profile" />
+
+    <fragment
+        android:id="@+id/shopRepairUpdaterFragment"
+        android:name="com.autocare.ui.shop.ShopRepairUpdaterFragment"
+        android:label="Update Repair"
+        tools:layout="@layout/fragment_shop_repair_updater">
+        <argument
+            android:name="carId"
+            app:argType="string" />
+        <argument
+            android:name="clientName"
+            app:argType="string" />
+        <argument
+            android:name="carModel"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/shopChatFragment"
+        android:name="com.autocare.ui.client.ChatMessageFragment"
+        android:label="Client Chat"
+        tools:layout="@layout/fragment_chat_message">
+        <argument
+            android:name="chatId"
+            android:defaultValue=""
+            app:argType="string" />
+        <argument
+            android:name="otherUserId"
+            app:argType="string" />
+        <argument
+            android:name="otherUserName"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/chatListFragment"
+        android:name="com.autocare.ui.client.ChatListFragment"
+        android:label="Messages"
+        tools:layout="@layout/fragment_chat_list">
+        <action
+            android:id="@+id/action_chatListFragment_to_chatMessageFragment"
+            app:destination="@id/shopChatFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/shopHistoryFragment"
+        android:name="com.autocare.ui.shop.ShopHistoryFragment"
+        android:label="Histórico"
+        tools:layout="@layout/fragment_shop_history">
+        <action
+            android:id="@+id/action_shopHistoryFragment_to_shopChatFragment"
+            app:destination="@id/shopChatFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.autocare.ui.settings.SettingsFragment"
+        android:label="Definições"
+        tools:layout="@layout/fragment_settings">
+        <action
+            android:id="@+id/action_settingsFragment_to_accountFragment"
+            app:destination="@id/accountFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/accountFragment"
+        android:name="com.autocare.ui.settings.AccountFragment"
+        android:label="Conta"
+        tools:layout="@layout/fragment_account" />
+</navigation>

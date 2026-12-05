@@ -1,0 +1,300 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AutoCare</string>
+
+    <!-- Role Selection & Login/Register -->
+    <string name="role_selection_title">Bem-vindo ao AutoCare</string>
+    <string name="role_selection_subtitle">A ligar Proprietários de Veículos a Oficinas</string>
+    <string name="role_user">Sou Utilizador</string>
+    <string name="role_shop">Sou Oficina</string>
+    <string name="login">Entrar</string>
+    <string name="register">Registar</string>
+    <string name="email_hint">Endereço de Email</string>
+    <string name="password_hint">Palavra-passe</string>
+    <string name="confirm_password_hint">Confirmar Palavra-passe</string>
+    <string name="name_hint">Nome Completo</string>
+    <string name="contact_hint">Número de Contacto</string>
+    <string name="shop_name_hint">Nome da Oficina</string>
+    <string name="no_account">Não tem conta? Registe-se</string>
+    <string name="already_have_account">Já tem conta? Entrar</string>
+
+    <!-- Email Verification -->
+    <string name="verification_title">Verificação de Email Necessária</string>
+    <string name="verification_desc">Enviámos um email de verificação para o seu endereço. Por favor, verifique antes de aceder à app.</string>
+    <string name="check_verification_status">Já Verifiquei o Email</string>
+    <string name="resend_verification">Reenviar Email de Verificação</string>
+    <string name="logout">Terminar Sessão</string>
+
+    <!-- Navigation & Menu -->
+    <string name="menu_garage">Garagem</string>
+    <string name="menu_recommendations">Oficinas</string>
+    <string name="menu_tracking">Seguimento</string>
+    <string name="menu_chats">Mensagens</string>
+    <string name="menu_dashboard">Dashboard</string>
+    <string name="menu_profile">Perfil</string>
+    <string name="menu_financials">Financeiro</string>
+    <string name="menu_history">Histórico</string>
+
+    <!-- User / Client App -->
+    <string name="add_new_car">Adicionar Carro</string>
+    <string name="car_profile_title">Perfil do Carro</string>
+    <string name="make_hint">Marca (ex. Ford)</string>
+    <string name="model_hint">Modelo (ex. Fiesta)</string>
+    <string name="year_hint">Ano</string>
+    <string name="mileage_hint">Quilometragem (km)</string>
+    <string name="save_car">Guardar Carro</string>
+    <string name="last_tire_change">Última Troca de Pneus (km)</string>
+    <string name="last_revision">Última Revisão (km)</string>
+
+    <!-- Alerts -->
+    <string name="tire_alert_msg">Atenção: Os pneus precisam de ser substituídos! Mais de 10.000 km desde a última troca.</string>
+    <string name="revision_alert_msg">Atenção: Revisão necessária! Mais de 15.000 km desde a última revisão.</string>
+
+    <!-- Repairs & AI Scanner -->
+    <string name="maintenance_log">Registo de Manutenção</string>
+    <string name="add_repair">Digitalizar Recibo</string>
+    <string name="problem_hint">Descrição do Problema</string>
+    <string name="cost_hint">Custo (€)</string>
+    <string name="shop_hint">Nome da Oficina</string>
+    <string name="saving_record">A guardar registo…</string>
+
+    <!-- Recommendations -->
+    <string name="recommendations_title">Oficinas Recomendadas</string>
+    <string name="select_problem">Selecionar/Escrever Problema</string>
+    <string name="search_recommendations">Pesquisar Melhores Oficinas</string>
+    <string name="shops_found">Encontradas %1$d recomendações para a sua pesquisa:</string>
+    <string name="no_shops_found">Nenhuma oficina encontrada para os critérios de pesquisa.</string>
+
+    <!-- Chat -->
+    <string name="type_message">Escreva uma mensagem…</string>
+    <string name="send">Enviar</string>
+
+    <!-- Shop App -->
+    <string name="shop_dashboard">Dashboard</string>
+    <string name="active_repairs">Reparações Ativas</string>
+    <string name="incoming_messages">Mensagens</string>
+    <string name="edit_shop_profile">Editar Perfil da Oficina</string>
+    <string name="mechanics_list">Mecânicos</string>
+    <string name="add_mechanic">Adicionar Mecânico</string>
+    <string name="set_shop_location">Definir Localização no Mapa</string>
+    <string name="update_repair_status">Atualizar Estado</string>
+    <string name="current_status">Estado Atual: %1$s</string>
+    <string name="client_name">Cliente: %1$s</string>
+    <string name="car_details">Carro: %1$s %2$s (%3$d)</string>
+
+    <!-- Status Strings -->
+    <string name="status_triage_label">Triagem</string>
+    <string name="status_parts_label">À Espera de Peças</string>
+    <string name="status_repair_label">Em Reparação</string>
+    <string name="status_ready_label">Pronto</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Definições</string>
+    <string name="settings_section_appearance">Aparência</string>
+    <string name="settings_section_language">Idioma</string>
+    <string name="settings_section_notifications">Notificações</string>
+    <string name="settings_section_security">Segurança</string>
+    <string name="settings_section_about">Sobre</string>
+    <string name="settings_dark_mode">Modo Escuro</string>
+    <string name="settings_language">Idioma / Language</string>
+    <string name="settings_notif_all">Todas as Notificações</string>
+    <string name="settings_notif_maintenance">Alertas de Manutenção</string>
+    <string name="settings_notif_chat">Notificações de Chat</string>
+    <string name="settings_notif_proposals">Propostas de Serviço</string>
+    <string name="settings_change_password">Alterar Password</string>
+    <string name="settings_logout">Terminar Sessão</string>
+    <string name="settings_terms">Termos de Utilização</string>
+    <string name="settings_privacy">Política de Privacidade</string>
+    <string name="settings_support">Suporte</string>
+    <string name="settings_app_version">Versão</string>
+    <string name="settings_account">Conta</string>
+
+    <!-- General -->
+    <string name="cancel">Cancelar</string>
+    <string name="profile_photo_title">Foto de Perfil</string>
+    <string name="photo_take">Tirar Foto</string>
+    <string name="photo_gallery">Escolher da Galeria</string>
+
+    <string name="language_dialog_title">Selecionar Idioma</string>
+
+    <!-- Garage -->
+    <string name="garage_title">A Minha Garagem</string>
+    <string name="my_cars">Os Meus Carros</string>
+    <string name="btn_profile">Perfil</string>
+    <string name="btn_logs">Registos</string>
+    <string name="btn_track">Seguir</string>
+
+    <!-- Tracking -->
+    <string name="step_triage">Triagem</string>
+    <string name="step_waiting_parts">À Espera de Peças</string>
+    <string name="step_in_repair">Em Reparação</string>
+    <string name="step_ready">Pronto para Levantamento</string>
+    <string name="btn_chat_mechanic">Fale com Mecânico</string>
+
+    <!-- Shop -->
+    <string name="history_title">Histórico</string>
+    <string name="financials_title">Financeiro</string>
+    <string name="chats_title">Mensagens</string>
+    <string name="btn_book">Reservar</string>
+    <string name="btn_chat">Chat</string>
+    <string name="btn_update">Atualizar</string>
+    <string name="badge_picked_up">Levantado</string>
+    <string name="label_entry_date">ENTRADA</string>
+    <string name="label_pickup_date">LEVANTAMENTO</string>
+    <string name="label_total">TOTAL COBRADO</string>
+
+    <!-- Role Selection -->
+    <string name="role_selection_choose">Escolha como quer continuar</string>
+    <string name="role_client">Sou Cliente</string>
+    <string name="role_client_desc">Gerir os seus veículos, encontrar mecânicos e acompanhar reparações</string>
+    <string name="role_shop_desc">Gerir ordens de reparação, conversar com clientes e atualizar estados</string>
+
+    <!-- Login / Register -->
+    <string name="login_welcome">BEM-VINDO DE VOLTA</string>
+    <string name="sign_in">Entrar</string>
+    <string name="login_signing_as_owner">A entrar como Proprietário de Carro</string>
+    <string name="label_email">EMAIL</string>
+    <string name="label_password">PALAVRA-PASSE</string>
+    <string name="forgot_password">Esqueceu a palavra-passe?</string>
+    <string name="login_or_continue_as">ou continuar como</string>
+    <string name="role_shop_owner">Dono de Oficina</string>
+    <string name="register_get_started">COMEÇAR</string>
+    <string name="register_create_account">Criar Conta</string>
+    <string name="register_as_owner">A registar uma nova Conta de Proprietário</string>
+    <string name="label_full_name">NOME COMPLETO</string>
+    <string name="label_phone">TELEFONE</string>
+    <string name="label_shop_name">NOME DA OFICINA</string>
+    <string name="label_confirm_password">CONFIRMAR PALAVRA-PASSE</string>
+    <string name="register_terms">Ao registar-se concorda com os nossos Termos de Utilização</string>
+    <string name="btn_back_sign_in">Voltar ao Início de Sessão</string>
+    <string name="verify_email_title">Verificar Email</string>
+    <string name="verify_email_desc">Enviámos um link de verificação para o seu endereço de email. Verifique a sua caixa de entrada e clique no link para confirmar a conta.</string>
+    <string name="resend_email_short">Reenviar Email</string>
+
+    <!-- Garage -->
+    <string name="garage_greeting">Bom dia,</string>
+    <string name="label_cars">Carros</string>
+    <string name="label_services">Serviços</string>
+    <string name="label_alerts">Alertas</string>
+    <string name="garage_empty">A sua garagem está vazia. Toque em + para adicionar o primeiro carro!</string>
+
+    <!-- Car Profile -->
+    <string name="label_vehicle_details">Detalhes do Veículo</string>
+    <string name="label_make">MARCA</string>
+    <string name="label_model_lbl">MODELO</string>
+    <string name="label_year">ANO</string>
+    <string name="label_mileage_km">QUILOMETRAGEM ATUAL (KM)</string>
+    <string name="label_last_tire_km">ÚLTIMA TROCA DE PNEUS (KM)</string>
+    <string name="label_last_revision_km">ÚLTIMA REVISÃO (KM)</string>
+    <string name="btn_save_changes">Guardar Alterações</string>
+    <string name="tire_alert_short">Troca de pneus recomendada</string>
+    <string name="revision_alert_short">Revisao recomendada</string>
+
+    <!-- Maintenance Log -->
+    <string name="label_total_spent">Total Gasto</string>
+    <string name="label_records">Registos</string>
+    <string name="label_no_records">Sem registos de manutenção</string>
+    <string name="label_ai_scan">Digitalizar IA</string>
+
+    <!-- Recommendations -->
+    <string name="label_nearby_shops">OFICINAS PRÓXIMAS</string>
+    <string name="btn_search_mechanics">Pesquisar Mecânicos</string>
+    <string name="label_best_match">Melhor Opção</string>
+
+    <!-- Chat -->
+    <string name="label_no_conversations">Sem conversas ainda</string>
+
+    <!-- Repair Tracking -->
+    <string name="label_active_repair">Reparação Ativa</string>
+    <string name="label_realtime_tracking">Acompanhamento em tempo real</string>
+    <string name="label_no_repairs">Sem reparações ativas</string>
+    <string name="label_select_vehicle">SELECIONAR VEÍCULO</string>
+    <string name="label_repair_status">Estado da Reparação</string>
+    <string name="label_completed">Concluído</string>
+    <string name="label_in_progress">Em curso...</string>
+    <string name="label_pending">Pendente</string>
+    <string name="label_cost_proposal">PROPOSTA DE CUSTO</string>
+    <string name="btn_accept">Aceitar</string>
+    <string name="btn_decline">Recusar</string>
+
+    <!-- Shop Profile -->
+    <string name="profile_shop_title">Perfil da Oficina</string>
+    <string name="label_address">MORADA</string>
+    <string name="label_description">DESCRIÇÃO</string>
+    <string name="label_specializations">ESPECIALIZAÇÕES</string>
+    <string name="spec_brakes">Travões</string>
+    <string name="spec_engine">Motor</string>
+    <string name="spec_suspension">Suspensão</string>
+    <string name="spec_electrical">Elétrica</string>
+    <string name="spec_tyres">Pneus</string>
+    <string name="spec_ac_systems">Ar Condicionado</string>
+    <string name="label_location">LOCALIZAÇÃO</string>
+    <string name="hint_tap_map">Toque no mapa para definir localização</string>
+    <string name="label_mechanics">MECÂNICOS</string>
+    <string name="btn_add">Adicionar</string>
+    <string name="btn_save_profile">Guardar Perfil</string>
+
+    <!-- Shop Dashboard -->
+    <string name="label_active">Ativos</string>
+    <string name="label_today">Hoje</string>
+    <string name="label_no_active_repairs">Sem reparações ativas</string>
+
+    <!-- Shop Financials -->
+    <string name="label_revenue">Receita</string>
+    <string name="label_costs">Custos</string>
+    <string name="label_profit">Lucro</string>
+    <string name="label_no_repairs_yet">Sem reparações ainda</string>
+
+    <!-- Shop History -->
+    <string name="label_no_history">Sem histórico de reparações ainda</string>
+
+    <!-- Shop Repair Updater -->
+    <string name="label_update_repair">Atualizar Reparação</string>
+    <string name="label_new_status">NOVO ESTADO</string>
+    <string name="label_picked_up_status">Levantado</string>
+    <string name="label_ready_pickup">Pronto para Levantamento</string>
+    <string name="btn_submit_update">Submeter Atualização</string>
+
+    <!-- Repair Financials -->
+    <string name="label_repair_financials">Financeiros da Reparação</string>
+    <string name="label_parts">PEÇAS</string>
+    <string name="btn_add_part">+ Adicionar Peça</string>
+    <string name="label_part_col">Peça</string>
+    <string name="label_qty_col">Qtd</string>
+    <string name="label_price_unit_col">€/un</string>
+    <string name="label_no_parts">Sem peças adicionadas</string>
+    <string name="label_parts_total">Total peças:</string>
+    <string name="label_labor">MÃO DE OBRA</string>
+    <string name="btn_add_labor">+ Adicionar Mão de Obra</string>
+    <string name="label_mechanic_col">Mecânico</string>
+    <string name="label_hours_col">Horas</string>
+    <string name="label_price_hour_col">€/h</string>
+    <string name="label_no_labor">Sem entradas de mão de obra</string>
+    <string name="label_labor_total">Total mão de obra:</string>
+    <string name="label_summary">RESUMO</string>
+    <string name="label_parts_cost">Custo peças</string>
+    <string name="label_labor_cost">Custo mão de obra</string>
+    <string name="label_total_cost">Custo total</string>
+    <string name="label_charged_client">COBRADO AO CLIENTE (€)</string>
+    <string name="label_estimated_profit">Lucro Estimado</string>
+    <string name="btn_save_financials">Guardar Financeiros</string>
+
+    <!-- Account -->
+    <string name="account_title">Conta</string>
+    <string name="label_age">IDADE</string>
+
+    <!-- Dialog Create Repair -->
+    <string name="dialog_select_vehicle">Selecionar Veículo do Cliente</string>
+    <string name="dialog_repair_type">Tipo de Reparação</string>
+    <string name="dialog_work_desc">Descrição do Trabalho Proposto</string>
+    <string name="dialog_estimated_price">Preço Estimado</string>
+
+    <!-- Item Labels -->
+    <string name="label_tires_due">Pneus a Trocar</string>
+    <string name="label_revision_due">Revisão Necessária</string>
+    <string name="label_parts_section">PEÇAS</string>
+    <string name="label_subtotal">Subtotal:</string>
+    <string name="label_labor_section">MÃO DE OBRA</string>
+    <string name="btn_chat_client">Chat com Cliente</string>
+    <string name="btn_edit_financials">Editar Financeiros</string>
+</resources>

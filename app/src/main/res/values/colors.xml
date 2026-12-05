@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand / Navy -->
+    <color name="primary">#1E293B</color>
+    <color name="primary_dark">#0F172A</color>
+    <color name="primary_light">#3B82F6</color>
+    <color name="primary_variant">#1a3a5c</color>
+
+    <!-- Blue accent -->
+    <color name="accent">#3B82F6</color>
+    <color name="accent_dark">#2563EB</color>
+    <color name="accent_container">#DBEAFE</color>
+
+    <!-- Surfaces -->
+    <color name="background">#EFF3F8</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="gray_light">#F8FAFC</color>
+    <color name="input_bg">#F8FAFC</color>
+
+    <!-- Text -->
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="text_hint">#94A3B8</color>
+
+    <!-- Structure -->
+    <color name="divider">#14000000</color>
+    <color name="border">#140F172A</color>
+
+    <!-- Status colors (Figma-accurate) -->
+    <color name="status_triage">#D97706</color>
+    <color name="status_triage_bg">#FEF3C7</color>
+    <color name="status_parts">#2563EB</color>
+    <color name="status_parts_bg">#DBEAFE</color>
+    <color name="status_repair">#7C3AED</color>
+    <color name="status_repair_bg">#EDE9FE</color>
+    <color name="status_ready">#059669</color>
+    <color name="status_ready_bg">#D1FAE5</color>
+    <color name="status_picked_up">#64748B</color>
+    <color name="status_picked_up_bg">#F1F5F9</color>
+
+    <!-- Semantic -->
+    <color name="green">#10B981</color>
+    <color name="green_bg">#D1FAE5</color>
+    <color name="green_text">#059669</color>
+    <color name="amber">#F59E0B</color>
+    <color name="amber_bg">#FEF3C7</color>
+    <color name="amber_text">#D97706</color>
+    <color name="red">#EF4444</color>
+    <color name="alert_warning">#EF4444</color>
+    <color name="alert_warning_bg">#FEE2E2</color>
+    <color name="red_bg">#FEE2E2</color>
+    <color name="red_text">#DC2626</color>
+    <color name="purple">#8B5CF6</color>
+    <color name="purple_bg">#EDE9FE</color>
+    <color name="purple_text">#7C3AED</color>
+
+    <!-- Button surfaces (override in values-night) -->
+    <color name="btn_grey_bg">#F1F5F9</color>
+    <color name="btn_dark_bg">#1E293B</color>
+    <color name="btn_white_bg">#FFFFFF</color>
+    <color name="btn_secondary_bg">#DBEAFE</color>
+    <color name="btn_ghost_border">#140F172A</color>
+
+    <!-- Util -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+    <color name="scrim">#99000000</color>
+    <color name="white_10">#1AFFFFFF</color>
+    <color name="white_08">#14FFFFFF</color>
+</resources>

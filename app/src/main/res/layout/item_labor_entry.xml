@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:layout_marginBottom="8dp">
+
+    <!-- Mechanic dropdown selector -->
+    <FrameLayout
+        android:layout_width="0dp"
+        android:layout_height="42dp"
+        android:layout_weight="3"
+        android:layout_marginEnd="6dp">
+
+        <AutoCompleteTextView
+            android:id="@+id/et_mechanic_name"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/bg_input"
+            android:hint="Select mechanic"
+            android:paddingStart="10dp"
+            android:paddingEnd="28dp"
+            android:textSize="13sp"
+            android:textColor="@color/text_primary"
+            android:textColorHint="@color/text_hint"
+            android:inputType="none"
+            android:focusable="true"
+            android:focusableInTouchMode="false"
+            android:cursorVisible="false"
+            android:completionThreshold="999"
+            tools:text="João" />
+
+        <!-- Chevron arrow -->
+        <ImageView
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:layout_gravity="center_vertical|end"
+            android:layout_marginEnd="8dp"
+            android:src="@drawable/ic_chevron_right"
+            android:rotation="90"
+            android:clickable="false"
+            android:focusable="false"
+            app:tint="@color/text_hint"
+            android:contentDescription="dropdown" />
+
+    </FrameLayout>
+
+    <!-- Hours -->
+    <EditText
+        android:id="@+id/et_labor_hours"
+        android:layout_width="0dp"
+        android:layout_height="42dp"
+        android:layout_weight="2"
+        android:background="@drawable/bg_input"
+        android:hint="Hours"
+        android:paddingStart="8dp"
+        android:paddingEnd="8dp"
+        android:textSize="13sp"
+        android:textColor="@color/text_primary"
+        android:textColorHint="@color/text_hint"
+        android:inputType="numberDecimal"
+        android:layout_marginEnd="6dp"
+        tools:text="3.5" />
+
+    <!-- Rate (auto-filled, editable) -->
+    <EditText
+        android:id="@+id/et_labor_rate"
+        android:layout_width="0dp"
+        android:layout_height="42dp"
+        android:layout_weight="2"
+        android:background="@drawable/bg_input"
+        android:hint="€/h"
+        android:paddingStart="8dp"
+        android:paddingEnd="8dp"
+        android:textSize="13sp"
+        android:textColor="@color/text_primary"
+        android:textColorHint="@color/text_hint"
+        android:inputType="numberDecimal"
+        android:layout_marginEnd="6dp"
+        tools:text="25.00" />
+
+    <!-- Delete -->
+    <ImageButton
+        android:id="@+id/btn_delete_labor"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:background="@drawable/bg_badge_red"
+        android:src="@drawable/ic_close"
+        android:contentDescription="Remove labor entry"
+        android:padding="8dp"
+        app:tint="@color/white" />
+
+</LinearLayout>

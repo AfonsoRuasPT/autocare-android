@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand -->
+    <color name="primary">#1E293B</color>
+    <color name="primary_dark">#020617</color>
+    <color name="primary_light">#60A5FA</color>
+    <color name="accent">#60A5FA</color>
+    <color name="accent_container">#1E3A5F</color>
+
+    <!-- Surfaces -->
+    <color name="background">#0A0F1E</color>
+    <color name="surface">#1E293B</color>
+    <color name="card_bg">#1E293B</color>
+    <color name="gray_light">#162032</color>
+
+    <!-- Text -->
+    <color name="text_primary">#F1F5F9</color>
+    <color name="text_secondary">#94A3B8</color>
+    <color name="text_hint">#64748B</color>
+
+    <!-- Structure -->
+    <color name="divider">#2D3F55</color>
+
+    <!-- Active Repair Statuses -->
+    <color name="status_triage">#F59E0B</color>
+    <color name="status_parts">#60A5FA</color>
+    <color name="status_repair">#A78BFA</color>
+    <color name="status_ready">#34D399</color>
+    <color name="status_picked_up">#94A3B8</color>
+    <color name="status_picked_up_bg">#1E293B</color>
+
+    <!-- Alerts -->
+    <color name="alert_warning">#F87171</color>
+    <color name="alert_warning_bg">#450A0A</color>
+
+    <!-- Inputs -->
+    <color name="input_bg">#162032</color>
+    <color name="border">#2D3F55</color>
+
+    <!-- Button surfaces (dark mode) -->
+    <color name="btn_grey_bg">#2D3F55</color>
+    <color name="btn_dark_bg">#0A0F1E</color>
+    <color name="btn_white_bg">#2D3F55</color>
+    <color name="btn_secondary_bg">#1E3A5F</color>
+    <color name="btn_ghost_border">#2D3F55</color>
+
+    <!-- Util -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+    <color name="scrim">#B3000000</color>
+</resources>

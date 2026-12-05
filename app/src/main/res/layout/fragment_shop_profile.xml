@@ -1,0 +1,366 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/background">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/primary"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:paddingTop="12dp"
+        android:paddingBottom="14dp">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/profile_shop_title"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@color/white" />
+
+        <ImageButton
+            android:id="@+id/menu_btn"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:background="@drawable/bg_header_icon"
+            android:src="@drawable/ic_more_vert"
+            android:contentDescription="Menu"
+            app:tint="@android:color/white" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:paddingTop="16dp"
+            android:paddingBottom="24dp">
+
+            <!-- Shop banner card -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="3dp"
+                app:strokeWidth="0dp"
+                app:cardBackgroundColor="@color/card_bg"
+                android:layout_marginBottom="14dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="130dp">
+
+                        <!-- Banner photo (fills the area) -->
+                        <ImageView
+                            android:id="@+id/img_banner"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:scaleType="centerCrop"
+                            android:background="@drawable/bg_shop_banner"
+                            android:contentDescription="Shop banner" />
+
+                        <!-- Camera button overlay — bottom right -->
+                        <com.google.android.material.floatingactionbutton.FloatingActionButton
+                            android:id="@+id/btn_change_banner"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="bottom|end"
+                            android:layout_margin="10dp"
+                            android:contentDescription="Change banner photo"
+                            app:srcCompat="@android:drawable/ic_menu_camera"
+                            app:backgroundTint="#CC000000"
+                            app:tint="@color/white"
+                            app:fabSize="mini"
+                            app:elevation="4dp" />
+                    </FrameLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:paddingStart="16dp"
+                        android:paddingEnd="16dp"
+                        android:paddingTop="14dp"
+                        android:paddingBottom="16dp">
+
+                        <TextView
+                            android:id="@+id/tv_shop_name_display"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Auto Centro Lisboa"
+                            android:textSize="17sp"
+                            android:textStyle="bold"
+                            android:textColor="@color/text_primary" />
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:layout_marginTop="2dp">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                                android:text="★ 4.9" android:textSize="13sp" android:textColor="@color/text_secondary" />
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                                android:text=" · " android:textSize="13sp" android:textColor="@color/text_secondary" />
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                                android:text="312 reviews" android:textSize="13sp" android:textColor="@color/text_secondary" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Form card -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="3dp"
+                app:strokeWidth="0dp"
+                app:cardBackgroundColor="@color/card_bg">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="20dp">
+
+                    <!-- Shop Name -->
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/label_shop_name" android:textSize="12sp" android:textStyle="bold"
+                        android:textColor="@color/text_secondary" android:textAllCaps="true"
+                        android:letterSpacing="0.06" android:layout_marginBottom="6dp" />
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="50dp"
+                        android:background="@drawable/bg_input" android:orientation="horizontal"
+                        android:gravity="center_vertical" android:paddingStart="14dp" android:paddingEnd="14dp"
+                        android:layout_marginBottom="14dp">
+                        <ImageView android:layout_width="16dp" android:layout_height="16dp"
+                            android:src="@drawable/ic_build" app:tint="@color/text_secondary"
+                            android:contentDescription="Shop" />
+                        <EditText android:id="@+id/shop_name_edit" android:layout_width="0dp"
+                            android:layout_height="match_parent" android:layout_weight="1"
+                            android:background="@null" android:hint="Auto Centro Lisboa"
+                            android:paddingStart="10dp" android:textSize="14sp"
+                            android:textColor="@color/text_primary" android:textColorHint="@color/text_hint"
+                            android:inputType="text" />
+                    </LinearLayout>
+
+                    <!-- Address -->
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/label_address" android:textSize="12sp" android:textStyle="bold"
+                        android:textColor="@color/text_secondary" android:textAllCaps="true"
+                        android:letterSpacing="0.06" android:layout_marginBottom="6dp" />
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="50dp"
+                        android:background="@drawable/bg_input" android:orientation="horizontal"
+                        android:gravity="center_vertical" android:paddingStart="14dp" android:paddingEnd="14dp"
+                        android:layout_marginBottom="14dp">
+                        <ImageView android:layout_width="16dp" android:layout_height="16dp"
+                            android:src="@drawable/ic_location_on" app:tint="@color/text_secondary"
+                            android:contentDescription="Location" />
+                        <EditText android:id="@+id/et_address" android:layout_width="0dp"
+                            android:layout_height="match_parent" android:layout_weight="1"
+                            android:background="@null" android:hint="Rua das Flores, 42 · Lisboa"
+                            android:paddingStart="10dp" android:textSize="14sp"
+                            android:textColor="@color/text_primary" android:textColorHint="@color/text_hint"
+                            android:inputType="textPostalAddress" />
+                    </LinearLayout>
+
+                    <!-- Phone -->
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/label_phone" android:textSize="12sp" android:textStyle="bold"
+                        android:textColor="@color/text_secondary" android:textAllCaps="true"
+                        android:letterSpacing="0.06" android:layout_marginBottom="6dp" />
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="50dp"
+                        android:background="@drawable/bg_input" android:orientation="horizontal"
+                        android:gravity="center_vertical" android:paddingStart="14dp" android:paddingEnd="14dp"
+                        android:layout_marginBottom="14dp">
+                        <ImageView android:layout_width="16dp" android:layout_height="16dp"
+                            android:src="@drawable/ic_phone" app:tint="@color/text_secondary"
+                            android:contentDescription="Phone" />
+                        <EditText android:id="@+id/contact_edit" android:layout_width="0dp"
+                            android:layout_height="match_parent" android:layout_weight="1"
+                            android:background="@null" android:hint="+351 21 345 6789"
+                            android:paddingStart="10dp" android:textSize="14sp"
+                            android:textColor="@color/text_primary" android:textColorHint="@color/text_hint"
+                            android:inputType="phone" />
+                    </LinearLayout>
+
+                    <!-- Description -->
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/label_description" android:textSize="12sp" android:textStyle="bold"
+                        android:textColor="@color/text_secondary" android:textAllCaps="true"
+                        android:letterSpacing="0.06" android:layout_marginBottom="6dp" />
+                    <EditText
+                        android:id="@+id/et_description"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/bg_input"
+                        android:padding="12dp"
+                        android:minLines="3"
+                        android:gravity="top"
+                        android:textSize="14sp"
+                        android:textColor="@color/text_primary"
+                        android:textColorHint="@color/text_hint"
+                        android:hint="Full-service auto repair shop..."
+                        android:inputType="textMultiLine"
+                        android:layout_marginBottom="14dp" />
+
+                    <!-- Specializations -->
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/label_specializations" android:textSize="12sp" android:textStyle="bold"
+                        android:textColor="@color/text_secondary" android:textAllCaps="true"
+                        android:letterSpacing="0.06" android:layout_marginBottom="10dp" />
+
+                    <com.google.android.material.chip.ChipGroup
+                        android:id="@+id/chip_group_specs"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="20dp"
+                        app:singleSelection="false">
+
+                        <com.google.android.material.chip.Chip
+                            android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="@string/spec_brakes" style="@style/Widget.Material3.Chip.Filter" />
+                        <com.google.android.material.chip.Chip
+                            android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="@string/spec_engine" style="@style/Widget.Material3.Chip.Filter" />
+                        <com.google.android.material.chip.Chip
+                            android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="@string/spec_suspension" style="@style/Widget.Material3.Chip.Filter" />
+                        <com.google.android.material.chip.Chip
+                            android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="@string/spec_electrical" style="@style/Widget.Material3.Chip.Filter" />
+                        <com.google.android.material.chip.Chip
+                            android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="@string/spec_tyres" style="@style/Widget.Material3.Chip.Filter" />
+                        <com.google.android.material.chip.Chip
+                            android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="@string/spec_ac_systems" style="@style/Widget.Material3.Chip.Filter" />
+                    </com.google.android.material.chip.ChipGroup>
+
+                    <!-- Map -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/label_location"
+                        android:textColor="@color/accent"
+                        android:textSize="10sp"
+                        android:textStyle="bold"
+                        android:letterSpacing="0.1"
+                        android:layout_marginTop="8dp"
+                        android:layout_marginBottom="4dp" />
+
+                    <com.google.android.gms.maps.MapView
+                        android:id="@+id/shop_map_view"
+                        android:layout_width="match_parent"
+                        android:layout_height="150dp"
+                        android:layout_marginBottom="4dp" />
+
+                    <TextView
+                        android:id="@+id/lat_lng_text"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/hint_tap_map"
+                        android:textColor="@color/text_secondary"
+                        android:textSize="11sp"
+                        android:layout_marginBottom="16dp"
+                        android:gravity="center" />
+
+                    <!-- Mechanics section -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/label_mechanics"
+                        android:textColor="@color/accent"
+                        android:textSize="10sp"
+                        android:textStyle="bold"
+                        android:letterSpacing="0.1"
+                        android:layout_marginBottom="6dp" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical"
+                        android:layout_marginBottom="8dp">
+
+                        <EditText
+                            android:id="@+id/mechanic_name_edit"
+                            android:layout_width="0dp"
+                            android:layout_height="50dp"
+                            android:layout_weight="1"
+                            android:background="@drawable/bg_input"
+                            android:hint="Mechanic name"
+                            android:paddingStart="14dp"
+                            android:paddingEnd="14dp"
+                            android:textSize="14sp"
+                            android:textColor="@color/text_primary"
+                            android:textColorHint="@color/text_hint"
+                            android:layout_marginEnd="8dp" />
+
+                        <Button
+                            android:id="@+id/add_mechanic_btn"
+                            android:layout_width="wrap_content"
+                            android:layout_height="50dp"
+                            android:background="@drawable/bg_button_primary"
+                            android:text="@string/btn_add"
+                            android:textColor="@color/white"
+                            android:textSize="13sp"
+                            android:paddingStart="16dp"
+                            android:paddingEnd="16dp"
+                            android:insetTop="0dp"
+                            android:insetBottom="0dp" />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/mechanics_list_container"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:layout_marginBottom="16dp" />
+
+                    <!-- Progress + Save -->
+                    <ProgressBar
+                        android:id="@+id/progress_bar"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center_horizontal"
+                        android:layout_marginBottom="8dp"
+                        android:visibility="gone" />
+
+                    <Button
+                        android:id="@+id/save_profile_btn"
+                        android:layout_width="match_parent"
+                        android:layout_height="50dp"
+                        android:background="@drawable/bg_button_primary"
+                        android:text="@string/btn_save_profile"
+                        android:textColor="@color/white"
+                        android:textSize="15sp"
+                        android:textStyle="bold"
+                        android:insetTop="0dp"
+                        android:insetBottom="0dp" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingTop="4dp"
+    android:paddingBottom="4dp">
+
+    <!-- User bubble (right-aligned) -->
+    <FrameLayout
+        android:id="@+id/fl_user_bubble"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="end"
+        android:layout_marginStart="48dp"
+        android:layout_marginEnd="4dp"
+        android:visibility="gone">
+
+        <TextView
+            android:id="@+id/tv_user_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_button_ai"
+            android:paddingStart="14dp"
+            android:paddingEnd="14dp"
+            android:paddingTop="10dp"
+            android:paddingBottom="10dp"
+            android:textColor="@color/white"
+            android:textSize="14sp"
+            android:lineSpacingMultiplier="1.3" />
+    </FrameLayout>
+
+    <!-- AI bubble (left-aligned) -->
+    <LinearLayout
+        android:id="@+id/ll_ai_bubble"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="start"
+        android:layout_marginStart="4dp"
+        android:layout_marginEnd="48dp"
+        android:orientation="horizontal"
+        android:gravity="top"
+        android:visibility="gone">
+
+        <!-- AI avatar -->
+        <TextView
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:background="@drawable/bg_badge_purple"
+            android:gravity="center"
+            android:text="✦"
+            android:textColor="#7C3AED"
+            android:textSize="12sp"
+            android:layout_marginEnd="8dp"
+            android:layout_marginTop="2dp" />
+
+        <TextView
+            android:id="@+id/tv_ai_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@color/card_bg"
+            android:paddingStart="14dp"
+            android:paddingEnd="14dp"
+            android:paddingTop="10dp"
+            android:paddingBottom="10dp"
+            android:textColor="@color/text_primary"
+            android:textSize="14sp"
+            android:lineSpacingMultiplier="1.3" />
+    </LinearLayout>
+</LinearLayout>

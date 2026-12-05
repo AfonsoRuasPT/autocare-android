@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AutoCare</string>
+
+    <!-- Role Selection & Login/Register -->
+    <string name="role_selection_title">Welcome to AutoCare</string>
+    <string name="role_selection_subtitle">Connecting Car Owners with Mechanic Shops</string>
+    <string name="role_user">I am a User</string>
+    <string name="role_shop">I am a Shop</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="email_hint">Email Address</string>
+    <string name="password_hint">Password</string>
+    <string name="confirm_password_hint">Confirm Password</string>
+    <string name="name_hint">Full Name</string>
+    <string name="contact_hint">Contact Phone Number</string>
+    <string name="shop_name_hint">Shop Name</string>
+    <string name="no_account">Don\'t have an account? Register</string>
+    <string name="already_have_account">Already have an account? Login</string>
+    
+    <!-- Email Verification -->
+    <string name="verification_title">Email Verification Required</string>
+    <string name="verification_desc">We have sent a verification email to your address. Please verify it before accessing the app.</string>
+    <string name="check_verification_status">I Verified My Email</string>
+    <string name="resend_verification">Resend Verification Email</string>
+    <string name="logout">Logout</string>
+
+    <!-- Navigation & Menu -->
+    <string name="menu_garage">Garage</string>
+    <string name="menu_recommendations">Find Shops</string>
+    <string name="menu_tracking">Tracking</string>
+    <string name="menu_chats">Chats</string>
+    <string name="menu_dashboard">Dashboard</string>
+    <string name="menu_profile">Shop Profile</string>
+
+    <!-- User / Client App -->
+    <string name="add_new_car">Add New Car</string>
+    <string name="car_profile_title">Car Profile</string>
+    <string name="make_hint">Make (e.g. Ford)</string>
+    <string name="model_hint">Model (e.g. Fiesta)</string>
+    <string name="year_hint">Year</string>
+    <string name="mileage_hint">Mileage (km)</string>
+    <string name="save_car">Save Car</string>
+    <string name="last_tire_change">Last Tire Change (Mileage)</string>
+    <string name="last_revision">Last Revision (Mileage)</string>
+    
+    <!-- Alerts -->
+    <string name="tire_alert_msg">Warning: Tires need replacing! Over 10,000 km since last change.</string>
+    <string name="revision_alert_msg">Warning: Revision is due! Over 15,000 km since last revision.</string>
+
+    <!-- Repairs & AI Scanner -->
+    <string name="maintenance_log">Maintenance Log</string>
+    <string name="add_repair">Scan Receipt</string>
+    <string name="problem_hint">Problem Description</string>
+    <string name="cost_hint">Cost (€)</string>
+    <string name="shop_hint">Shop Name</string>
+    <string name="saving_record">Saving Record...</string>
+    
+    <!-- Recommendations -->
+    <string name="recommendations_title">Shop Recommendations</string>
+    <string name="select_problem">Select/Type Problem</string>
+    <string name="search_recommendations">Search Best Shops</string>
+    <string name="shops_found">Found %1$d recommendations matching your search:</string>
+    <string name="no_shops_found">No shops found matching the search criteria.</string>
+
+    <!-- Chat -->
+    <string name="type_message">Type a message...</string>
+    <string name="send">Send</string>
+
+    <!-- Shop App -->
+    <string name="shop_dashboard">Shop Dashboard</string>
+    <string name="active_repairs">Active Client Repairs</string>
+    <string name="incoming_messages">Incoming Messages</string>
+    <string name="edit_shop_profile">Edit Shop Profile</string>
+    <string name="mechanics_list">Mechanics</string>
+    <string name="add_mechanic">Add Mechanic</string>
+    <string name="set_shop_location">Set Shop Location on Map</string>
+    <string name="update_repair_status">Update Repair Status</string>
+    <string name="current_status">Current Status: %1$s</string>
+    <string name="client_name">Client: %1$s</string>
+    <string name="car_details">Car: %1$s %2$s (%3$d)</string>
+
+    <!-- Status Strings -->
+    <string name="status_triage_label">Triage</string>
+    <string name="status_parts_label">Waiting for Parts</string>
+    <string name="status_repair_label">In Repair</string>
+    <string name="status_ready_label">Ready</string>
+
+    <!-- Bottom Nav (Shop) -->
+    <string name="menu_financials">Financials</string>
+    <string name="menu_history">History</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_appearance">Appearance</string>
+    <string name="settings_section_language">Language</string>
+    <string name="settings_section_notifications">Notifications</string>
+    <string name="settings_section_security">Security</string>
+    <string name="settings_section_about">About</string>
+    <string name="settings_dark_mode">Dark Mode</string>
+    <string name="settings_language">Language / Idioma</string>
+    <string name="settings_notif_all">All Notifications</string>
+    <string name="settings_notif_maintenance">Maintenance Alerts</string>
+    <string name="settings_notif_chat">Chat Notifications</string>
+    <string name="settings_notif_proposals">Service Proposals</string>
+    <string name="settings_change_password">Change Password</string>
+    <string name="settings_logout">Sign Out</string>
+    <string name="settings_terms">Terms of Service</string>
+    <string name="settings_privacy">Privacy Policy</string>
+    <string name="settings_support">Support</string>
+    <string name="settings_app_version">Version</string>
+    <string name="settings_account">Account</string>
+
+    <!-- General -->
+    <string name="cancel">Cancel</string>
+    <string name="profile_photo_title">Profile Photo</string>
+    <string name="photo_take">Take Photo</string>
+    <string name="photo_gallery">Choose from Gallery</string>
+
+    <string name="language_dialog_title">Select Language</string>
+
+    <!-- Garage -->
+    <string name="garage_title">My Garage</string>
+    <string name="my_cars">My Cars</string>
+    <string name="btn_profile">Profile</string>
+    <string name="btn_logs">Logs</string>
+    <string name="btn_track">Track</string>
+
+    <!-- Tracking -->
+    <string name="step_triage">Triage</string>
+    <string name="step_waiting_parts">Waiting for Parts</string>
+    <string name="step_in_repair">In Repair</string>
+    <string name="step_ready">Ready for Pickup</string>
+    <string name="btn_chat_mechanic">Chat with Mechanic</string>
+
+    <!-- Shop -->
+    <string name="history_title">History</string>
+    <string name="financials_title">Financials</string>
+    <string name="chats_title">Messages</string>
+    <string name="btn_book">Book</string>
+    <string name="btn_chat">Chat</string>
+    <string name="btn_update">Update</string>
+    <string name="badge_picked_up">Picked Up</string>
+    <string name="label_entry_date">ENTRY</string>
+    <string name="label_pickup_date">PICKUP</string>
+    <string name="label_total">TOTAL CHARGED</string>
+
+    <!-- Role Selection -->
+    <string name="role_selection_choose">Choose how you want to continue</string>
+    <string name="role_client">I\'m a Client</string>
+    <string name="role_client_desc">Manage your vehicles, find mechanics &amp; track repairs</string>
+    <string name="role_shop_desc">Manage repair orders, chat with clients &amp; update statuses</string>
+
+    <!-- Login / Register -->
+    <string name="login_welcome">WELCOME BACK</string>
+    <string name="sign_in">Sign In</string>
+    <string name="login_signing_as_owner">Signing in as Car Owner</string>
+    <string name="label_email">EMAIL</string>
+    <string name="label_password">PASSWORD</string>
+    <string name="forgot_password">Forgot password?</string>
+    <string name="login_or_continue_as">or continue as</string>
+    <string name="role_shop_owner">Shop Owner</string>
+    <string name="register_get_started">GET STARTED</string>
+    <string name="register_create_account">Create Account</string>
+    <string name="register_as_owner">Registering a new Car Owner Account</string>
+    <string name="label_full_name">FULL NAME</string>
+    <string name="label_phone">PHONE</string>
+    <string name="label_shop_name">SHOP NAME</string>
+    <string name="label_confirm_password">CONFIRM PASSWORD</string>
+    <string name="register_terms">By registering you agree to our Terms of Service</string>
+    <string name="btn_back_sign_in">Back to Sign In</string>
+    <string name="verify_email_title">Verify Your Email</string>
+    <string name="verify_email_desc">We sent a verification link to your email address. Please check your inbox and tap the link to confirm your account.</string>
+    <string name="resend_email_short">Resend Email</string>
+
+    <!-- Garage -->
+    <string name="garage_greeting">Good morning,</string>
+    <string name="label_cars">Cars</string>
+    <string name="label_services">Services</string>
+    <string name="label_alerts">Alerts</string>
+    <string name="garage_empty">Your garage is empty. Tap + to add your first car!</string>
+
+    <!-- Car Profile -->
+    <string name="label_vehicle_details">Vehicle Details</string>
+    <string name="label_make">MAKE</string>
+    <string name="label_model_lbl">MODEL</string>
+    <string name="label_year">YEAR</string>
+    <string name="label_mileage_km">CURRENT MILEAGE (KM)</string>
+    <string name="label_last_tire_km">LAST TIRE CHANGE (KM)</string>
+    <string name="label_last_revision_km">LAST REVISION (KM)</string>
+    <string name="btn_save_changes">Save Changes</string>
+    <string name="tire_alert_short">Tire change recommended</string>
+    <string name="revision_alert_short">Revision recommended</string>
+
+    <!-- Maintenance Log -->
+    <string name="label_total_spent">Total Spent</string>
+    <string name="label_records">Records</string>
+    <string name="label_no_records">No maintenance records yet</string>
+    <string name="label_ai_scan">AI Scan</string>
+
+    <!-- Recommendations -->
+    <string name="label_nearby_shops">NEARBY SHOPS</string>
+    <string name="btn_search_mechanics">Search Mechanics</string>
+    <string name="label_best_match">Best Match</string>
+
+    <!-- Chat -->
+    <string name="label_no_conversations">No conversations yet</string>
+
+    <!-- Repair Tracking -->
+    <string name="label_active_repair">Active Repair</string>
+    <string name="label_realtime_tracking">Real-time tracking</string>
+    <string name="label_no_repairs">No active repairs</string>
+    <string name="label_select_vehicle">SELECT VEHICLE</string>
+    <string name="label_repair_status">Repair Status</string>
+    <string name="label_completed">Completed</string>
+    <string name="label_in_progress">In progress...</string>
+    <string name="label_pending">Pending</string>
+    <string name="label_cost_proposal">COST PROPOSAL</string>
+    <string name="btn_accept">Accept</string>
+    <string name="btn_decline">Decline</string>
+
+    <!-- Shop Profile -->
+    <string name="profile_shop_title">Shop Profile</string>
+    <string name="label_address">ADDRESS</string>
+    <string name="label_description">DESCRIPTION</string>
+    <string name="label_specializations">SPECIALIZATIONS</string>
+    <string name="spec_brakes">Brakes</string>
+    <string name="spec_engine">Engine</string>
+    <string name="spec_suspension">Suspension</string>
+    <string name="spec_electrical">Electrical</string>
+    <string name="spec_tyres">Tyres</string>
+    <string name="spec_ac_systems">AC Systems</string>
+    <string name="label_location">LOCATION</string>
+    <string name="hint_tap_map">Tap map to set location</string>
+    <string name="label_mechanics">MECHANICS</string>
+    <string name="btn_add">Add</string>
+    <string name="btn_save_profile">Save Profile</string>
+
+    <!-- Shop Dashboard -->
+    <string name="label_active">Active</string>
+    <string name="label_today">Today</string>
+    <string name="label_no_active_repairs">No active repairs</string>
+
+    <!-- Shop Financials -->
+    <string name="label_revenue">Revenue</string>
+    <string name="label_costs">Costs</string>
+    <string name="label_profit">Profit</string>
+    <string name="label_no_repairs_yet">No repairs yet</string>
+
+    <!-- Shop History -->
+    <string name="label_no_history">No repair history yet</string>
+
+    <!-- Shop Repair Updater -->
+    <string name="label_update_repair">Update Repair</string>
+    <string name="label_new_status">NEW STATUS</string>
+    <string name="label_picked_up_status">Picked Up</string>
+    <string name="label_ready_pickup">Ready for Pickup</string>
+    <string name="btn_submit_update">Submit Update</string>
+
+    <!-- Repair Financials -->
+    <string name="label_repair_financials">Repair Financials</string>
+    <string name="label_parts">PARTS</string>
+    <string name="btn_add_part">+ Add Part</string>
+    <string name="label_part_col">Part</string>
+    <string name="label_qty_col">Qty</string>
+    <string name="label_price_unit_col">€/unit</string>
+    <string name="label_no_parts">No parts added yet</string>
+    <string name="label_parts_total">Parts total:</string>
+    <string name="label_labor">LABOR</string>
+    <string name="btn_add_labor">+ Add Labor</string>
+    <string name="label_mechanic_col">Mechanic</string>
+    <string name="label_hours_col">Hours</string>
+    <string name="label_price_hour_col">€/h</string>
+    <string name="label_no_labor">No labor entries yet</string>
+    <string name="label_labor_total">Labor total:</string>
+    <string name="label_summary">SUMMARY</string>
+    <string name="label_parts_cost">Parts cost</string>
+    <string name="label_labor_cost">Labor cost</string>
+    <string name="label_total_cost">Total cost</string>
+    <string name="label_charged_client">CHARGED TO CLIENT (€)</string>
+    <string name="label_estimated_profit">Estimated Profit</string>
+    <string name="btn_save_financials">Save Financials</string>
+
+    <!-- Account -->
+    <string name="account_title">Account</string>
+    <string name="label_age">AGE</string>
+
+    <!-- Dialog Create Repair -->
+    <string name="dialog_select_vehicle">Select Client\'s Vehicle</string>
+    <string name="dialog_repair_type">Type of Repair</string>
+    <string name="dialog_work_desc">Proposed Work Description</string>
+    <string name="dialog_estimated_price">Estimated Price</string>
+
+    <!-- Item Labels -->
+    <string name="label_tires_due">Tires Due</string>
+    <string name="label_revision_due">Revision Due</string>
+    <string name="label_parts_section">PARTS</string>
+    <string name="label_subtotal">Subtotal:</string>
+    <string name="label_labor_section">LABOR</string>
+    <string name="btn_chat_client">Chat with Client</string>
+    <string name="btn_edit_financials">Edit Financials</string>
+</resources>
